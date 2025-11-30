@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Two-Zone Time Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="header">
+    <h1>🌍 World Time Converter</h1>
+    <p>Compare times across different timezones instantly</p>
+  </div>
+
+  <div class="container">
+    <div class="timezone-card">
+      <label for="tzA">Timezone A</label>
+      <input type="text" id="searchA" placeholder="🔍 Search timezone..." />
+      <select id="tzA" size="6"></select>
+      <div class="popular-zones">
+        <span class="popular-label">Popular:</span>
+        <button class="quick-tz" data-target="tzA" data-tz="America/New_York">NYC</button>
+        <button class="quick-tz" data-target="tzA" data-tz="Europe/London">London</button>
+        <button class="quick-tz" data-target="tzA" data-tz="Asia/Tokyo">Tokyo</button>
+      </div>
+    </div>
+
+    <div class="timezone-card">
+      <label for="tzB">Timezone B</label>
+      <input type="text" id="searchB" placeholder="🔍 Search timezone..." />
+      <select id="tzB" size="6"></select>
+      <div class="popular-zones">
+        <span class="popular-label">Popular:</span>
+        <button class="quick-tz" data-target="tzB" data-tz="America/Los_Angeles">LA</button>
+        <button class="quick-tz" data-target="tzB" data-tz="Europe/Paris">Paris</button>
+        <button class="quick-tz" data-target="tzB" data-tz="Australia/Sydney">Sydney</button>
+      </div>
+    </div>
+
+    <div id="result" class="result-display"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
